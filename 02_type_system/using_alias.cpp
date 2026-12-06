@@ -5,7 +5,7 @@ using number_t = int;
 
 int main() {
      
-    text_t name = "Alice";
+    text_t name = "Siam";
     number_t age = 30;
 
     std::cout << "Name: " << name << std::endl;
