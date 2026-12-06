@@ -6,7 +6,7 @@ typedef int number_t;
 
 int main() {
 
-    text_t Name = "Bro Code";
+    text_t Name = "Abdullah Musa";
     number_t Age = 20;
 
     std::cout << Name << std::endl;
